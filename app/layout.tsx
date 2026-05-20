@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    url: 'https.//relatioapp.netlify.app',
+    url: 'https://relatioapp.netlify.app',
     siteName: 'RELATIO',
     title: 'RELATIO - Simulador de Decisiones de Pareja',
     description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. Un simulador humorístico, viral y totalmente compartible.',
     images: [
       {
-        url: 'https.//relatioapp.netlify.app/og-image.jpg',
+        url: 'og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'RELATIO - Simulador de Decisiones de Pareja'
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'RELATIO - Simulador de Decisiones de Pareja',
     description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. ¿Sobrevivirá tu relación?',
-    images: ['https.//relatioapp.netlify.app/og-image.jpg'],
+    images: ['og-image.jpg'],
     creator: '@relatio'
   },
   robots: {
