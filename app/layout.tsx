@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    url: 'https://relatio.app',
+    url: 'relatioapp.netlify.app',
     siteName: 'RELATIO',
     title: 'RELATIO - Simulador de Decisiones de Pareja',
     description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. Un simulador humorístico, viral y totalmente compartible.',
