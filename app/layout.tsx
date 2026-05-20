@@ -14,6 +14,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://relatioapp.netlify.app/'),
   title: 'RELATIO - Simulador de Decisiones de Pareja',
   description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. Un simulador humorístico, viral y totalmente compartible. ¿Sobrevivirá tu relación?',
   keywords: ['simulador', 'pareja', 'relación', 'juego', 'decisiones', 'humor', 'viral'],
@@ -22,13 +23,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    url: 'relatioapp.netlify.app',
+    url: 'https.//relatioapp.netlify.app',
     siteName: 'RELATIO',
     title: 'RELATIO - Simulador de Decisiones de Pareja',
     description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. Un simulador humorístico, viral y totalmente compartible.',
     images: [
       {
-        url: '/og-image.jpg',
+        url: 'https.//relatioapp.netlify.app/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'RELATIO - Simulador de Decisiones de Pareja'
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'RELATIO - Simulador de Decisiones de Pareja',
     description: 'Toma decisiones cotidianas en una relación y descubre cómo evoluciona. ¿Sobrevivirá tu relación?',
-    images: ['/og-image.jpg'],
+    images: ['https.//relatioapp.netlify.app/og-image.jpg'],
     creator: '@relatio'
   },
   robots: {
